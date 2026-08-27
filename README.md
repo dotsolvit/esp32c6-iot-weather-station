@@ -67,6 +67,8 @@ Below is the compiled interface showcasing smooth real-time metric tracking and 
 
 * **Persistent Boot Counting:** The boot counter persists through sleep periods by utilizing the microcontroller's low-power RTC RAM storage.
 
+* **Real-Time Battery Monitoring:** Integrated a voltage and percentage tracking system for the battery bank, featuring dynamic battery status renders inside Home Assistant.
+
 
 
 ---
@@ -86,6 +88,8 @@ The physical hardware layout is composed of the following modules:
 4. **Control Switch:** A physical ON/OFF toggle switch (SPST) to isolate the battery bank during storage.
 
 5. **Diagnostics Bridge:** Features an integrated pin header with a removable jumper. This allows developers to easily bridge a multimeter in series with the main power rail for real-time current measurements.
+
+6. **Managed Voltage Divider:** Built using two identical 100 kΩ resistors. The lower leg is connected to the digital GPIO21 pin, allowing the MCU to completely isolate the divider from GND (High-Z) during deep sleep, eliminating a continuous 30 µA parasitic current drain.
 
 
 
