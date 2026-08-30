@@ -89,7 +89,7 @@ The physical hardware layout is composed of the following modules:
 
 5. **Diagnostics Bridge:** Features an integrated pin header with a removable jumper. This allows developers to easily bridge a multimeter in series with the main power rail for real-time current measurements.
 
-6. **Managed Voltage Divider:** Built using two identical 100 kΩ resistors. The lower leg is connected to the digital GPIO21 pin, allowing the MCU to completely isolate the divider from GND (High-Z) during deep sleep, eliminating a continuous 30 µA parasitic current drain.
+6. **Voltage Divider:** Built using two identical 100 kΩ resistors.
 
 
 

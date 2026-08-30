@@ -1,6 +1,6 @@
 /* 
   ==================================================================================
-  ESP32-C6 Autonomous Low-Power IoT Weather Station v2
+  ESP32-C6 Autonomous Low-Power IoT Weather Station v3
   Автономна енергоефективна IoT Метеостанція на ESP32-C6
   
   [EN] ENVIRONMENT SETUP / [UA] НАЛАШТУВАННЯ СЕРЕДОВИЩА:
@@ -44,7 +44,6 @@ const int mqtt_port = 1883;
 #define I2C_SDA 19           // GPIO19 - I2C Data / Дані I2C
 #define I2C_SCL 20           // GPIO20 - I2C Clock / Синхронізація I2C
 #define BAT_ADC_PIN 1        // GPIO1  - Battery Analog Read / Аналоговий вхід вольтметра
-#define BAT_GND_PIN 21       // GPIO21 - Battery Divider GND control / Керування землею дільника
 #define RGB_PIN 8            // GPIO8  - Onboard WS2812B RGB LED / Вбудований світлодіод
 #define NUM_PIXELS 1
 
@@ -70,9 +69,6 @@ void setup() {
   // 1. Power up sensors and enable battery divider / Подаємо живлення на датчики та дільник батареї
   pinMode(SENSOR_POWER_PIN, OUTPUT);
   digitalWrite(SENSOR_POWER_PIN, HIGH);
-  
-  pinMode(BAT_GND_PIN, OUTPUT);
-  digitalWrite(BAT_GND_PIN, LOW); // Connect divider bottom leg to GND / Притискаємо дільник до землі
 
   Serial.begin(115200);
   delay(500); // Allow USB Serial to initialize / Даємо час для ініціалізації Serial
@@ -102,9 +98,6 @@ void setup() {
     delay(5);
   }
   float adc_raw = adc_raw_sum / 5.0;
-
-  // Turn off battery divider path to save power / Знеструмлюємо дільник, перевівши в High-Z
-  pinMode(BAT_GND_PIN, INPUT);
 
   // Calculate voltage using custom calibrated coefficient / Розрахунок напруги за коефіцієнтом
   float bat_voltage = (adc_raw / 4095.0) * CALIBRATED_COEFFICIENT;  // 8.145
