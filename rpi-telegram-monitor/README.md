@@ -1,4 +1,4 @@
-\# Raspberry Pi Telegram Monitor
+# Raspberry Pi Telegram Monitor
 
 
 
@@ -12,13 +12,13 @@ This Python script is designed to run on a Raspberry Pi (or any other Linux serv
 
 
 
-\---
+---
 
 
 
 
 
-\## Installation / Встановлення:
+## Installation / Встановлення:
 
 
 
@@ -26,17 +26,17 @@ This Python script is designed to run on a Raspberry Pi (or any other Linux serv
 
 
 
-MQTT\_BROKER=localhost
+MQTT_BROKER=localhost
 
-MQTT\_TOPIC=home/weather/metrics
+MQTT_TOPIC=home/weather/metrics
 
-TG\_TOKEN=YOUR\_TOKEN
+TG_TOKEN=YOUR_TOKEN
 
-TG\_CHAT\_ID=YOUR\_CHAT\_ID
+TG_CHAT_ID=YOUR_CHAT_ID
 
 
 
-2\. Install the libraries / Встановіть бібліотеки: 
+2. Install the libraries / Встановіть бібліотеки: 
 
 
 
