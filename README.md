@@ -69,6 +69,8 @@ Below is the compiled interface showcasing smooth real-time metric tracking and 
 
 * **Real-Time Battery Monitoring:** Integrated a voltage and percentage tracking system for the battery bank, featuring dynamic battery status renders inside Home Assistant.
 
+* **Raspberry Pi Monitoring:** Includes a Python script for Raspberry Pi 5 that analyzes network quality (packet loss) and sends hourly weather summaries and battery status directly to your Telegram channel. Code and setup guide are available in the `rpi-telegram-monitor` directory.
+
 
 
 ---
@@ -114,6 +116,8 @@ The physical hardware layout is composed of the following modules:
 * `/docs` — Step-by-step setup guides for Mosquitto MQTT and Docker installation on Raspberry Pi OS.
 
 * `/images` — UI dashboard screenshots, performance charts, and architecture diagrams.
+
+* `/rpi-telegram-monitor` — Code and instructions for monitoring via Raspberry Pi that sends average weather data to Telegram.
 
 
 
