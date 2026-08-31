@@ -36,7 +36,7 @@ TG\_CHAT\_ID=YOUR\_CHAT\_ID
 
 
 
-2\. Install the libraries / Встановіть бібліотеки: 
+2\. Install the libraries / Встановіть бібліотеки:
 
 
 
